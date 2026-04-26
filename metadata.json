@@ -1,0 +1,6 @@
+{
+  "name": "Magic Storybook",
+  "description": "A fun storytelling app for kids aged 6+ that creates simple, magical adventures with custom characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Storytelling", "Image Generation"]
+}

@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "SavedStory": {
+      "title": "SavedStory",
+      "description": "A story saved by a user to their personal library.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "character": { "type": "string" },
+        "value": { "type": "string" },
+        "setting": { "type": "string" },
+        "userId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "content", "imageUrl", "userId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "stories": {
+      "schema": "SavedStory",
+      "description": "Personal library of magic stories."
+    }
+  }
+}
